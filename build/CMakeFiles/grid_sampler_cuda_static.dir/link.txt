@@ -1,0 +1,2 @@
+/usr/bin/ar qc libgrid_sampler_cuda_static.a CMakeFiles/grid_sampler_cuda_static.dir/grid_sampler.cu.o
+/usr/bin/ranlib libgrid_sampler_cuda_static.a

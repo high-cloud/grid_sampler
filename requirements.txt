@@ -1,0 +1,12 @@
+# Python依赖
+numpy>=1.19.0
+pybind11>=2.6.0
+
+# 构建依赖
+cmake>=3.18
+setuptools>=40.0.0
+wheel>=0.36.0
+
+# 可选：用于测试和开发
+pytest>=6.0.0
+matplotlib>=3.3.0

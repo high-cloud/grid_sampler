@@ -1,0 +1,1 @@
+-I/usr/local/cuda/include -isystem /home/yyd/miniconda3/include/python3.7m -isystem "/home/yyd/miniconda3/lib/python3.7/site-packages/pybind11/include"

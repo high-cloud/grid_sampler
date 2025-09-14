@@ -1,0 +1,9 @@
+/home/yyd/code/others_projects/310/grid_sampler/build/CMakeFiles/grid_sampler_cuda_static.dir
+/home/yyd/code/others_projects/310/grid_sampler/build/CMakeFiles/grid_sampler_cuda_lib.dir
+/home/yyd/code/others_projects/310/grid_sampler/build/CMakeFiles/test_cuda_kernel.dir
+/home/yyd/code/others_projects/310/grid_sampler/build/CMakeFiles/edit_cache.dir
+/home/yyd/code/others_projects/310/grid_sampler/build/CMakeFiles/rebuild_cache.dir
+/home/yyd/code/others_projects/310/grid_sampler/build/CMakeFiles/list_install_components.dir
+/home/yyd/code/others_projects/310/grid_sampler/build/CMakeFiles/install.dir
+/home/yyd/code/others_projects/310/grid_sampler/build/CMakeFiles/install/local.dir
+/home/yyd/code/others_projects/310/grid_sampler/build/CMakeFiles/install/strip.dir
